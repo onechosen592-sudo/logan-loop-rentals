@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Logan Loop Rentals (Demo)</title>
+<meta name="claude:search" content="Car rental website for Logan Loop Rentals. Visitors browse photos of the cars, see weekly and monthly deals, book online, apply as a rideshare driver and complete trip check-ins. White and electric blue design with car photos on the home page.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22%23fcf0da%22/%3E%3Cg%20transform%3D%22translate%280%20-8%29%22%3E%3Cpath%20d%3D%22M17%2078%20A34%2034%200%201%201%2083%2078%22%20fill%3D%22none%22%20stroke%3D%22%2326190e%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M70%2034%20A34%2034%200%200%201%2083%2078%22%20fill%3D%22none%22%20stroke%3D%22%23e8670c%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M50%2066%20L71%2042%22%20stroke%3D%22%23e8670c%22%20stroke-width%3D%228%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2266%22%20r%3D%229%22%20fill%3D%22%23e8670c%22/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -250,6 +251,11 @@ nav a[aria-current="page"] { border-color: var(--gold); }
 .xcard b { font-family: var(--display); font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; font-size: 1.35rem; line-height: 1.05; }
 .xcard b::after { content: " \2192"; color: var(--orange); }
 .xcard span { color: var(--muted); font-size: 0.95rem; }
+.xcard { overflow: hidden; align-content: start; }
+.xcard img { display: block; width: calc(100% + 40px); max-width: none; margin: -18px -20px 10px; aspect-ratio: 16 / 9; object-fit: cover; }
+.hero-side { display: grid; gap: 18px; min-width: 0; }
+.hero-photo { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 75%; border-radius: 18px; box-shadow: 0 16px 40px rgba(15, 23, 42, 0.18); }
+.deal-photo { display: block; width: 100%; max-width: 220px; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 10px; margin-bottom: 10px; }
 .home-about { padding-top: 8px; }
 .about-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 32px; align-items: start; }
 .about-text p { margin-top: 12px; font-size: 1.08rem; max-width: 56ch; }
@@ -638,11 +644,14 @@ input.sig { font-family: "Brush Script MT", "Segoe Script", cursive; font-size: 
           <a class="btn ghost" href="#fleet">See the cars</a>
         </div>
       </div>
+      <div class="hero-side">
+      <img class="hero-photo" src="images/kia-sorento.webp" alt="White Kia Sorento parked on a tree-lined street">
       <ol class="steps" aria-label="How it works">
         <li><span class="n">1</span><div><b>Pick your car</b><span>Browse the fleet and choose your dates.</span></div></li>
         <li><span class="n">2</span><div><b>Pay online</b><span>Pay by card on Stripe's secure checkout page.</span></div></li>
         <li><span class="n">3</span><div><b>Get the car</b><span>Pick it up any hour, or have it delivered between 7 AM and 4 PM.</span></div></li>
       </ol>
+      </div>
     </div>
   </div>
 
@@ -666,12 +675,12 @@ input.sig { font-family: "Brush Script MT", "Segoe Script", cursive; font-size: 
     <div class="wrap">
       <div class="head"><div><div class="eyebrow">Start here</div><h2>What do you need?</h2></div></div>
       <div class="explore">
-        <a class="xcard" href="#fleet"><b>See our cars</b><span>Sedans, SUVs, vans and trucks with daily rates.</span></a>
-        <a class="xcard" href="#deals"><b>Weekly &amp; monthly deals</b><span>Pay less when you rent for 7 or 30 days.</span></a>
-        <a class="xcard" href="#howto"><b>How pickup works</b><span>Step-by-step video in 7 languages.</span></a>
-        <a class="xcard" href="#book"><b>Book a car</b><span>Reserve and pay online in a few minutes.</span></a>
-        <a class="xcard" href="#drivers"><b>Rideshare &amp; delivery drivers</b><span>Uber, Lyft and DoorDash drivers apply here.</span></a>
-        <a class="xcard" href="#delivery"><b>Delivery</b><span>We bring the car to you, 7 AM to 4 PM.</span></a>
+        <a class="xcard" href="#fleet"><img src="images/hyundai-elantra-hybrid.webp" alt="" loading="lazy"><b>See our cars</b><span>Sedans, SUVs, vans and trucks with daily rates.</span></a>
+        <a class="xcard" href="#deals"><img src="images/chevrolet-impala.webp" alt="" loading="lazy"><b>Weekly &amp; monthly deals</b><span>Pay less when you rent for 7 or 30 days.</span></a>
+        <a class="xcard" href="#howto"><img src="images/toyota-corolla-white.webp" alt="" loading="lazy"><b>How pickup works</b><span>Step-by-step video in 7 languages.</span></a>
+        <a class="xcard" href="#book"><img src="images/bmw-3-series.webp" alt="" loading="lazy"><b>Book a car</b><span>Reserve and pay online in a few minutes.</span></a>
+        <a class="xcard" href="#drivers"><img src="images/toyota-corolla-black.webp" alt="" loading="lazy"><b>Rideshare &amp; delivery drivers</b><span>Uber, Lyft and DoorDash drivers apply here.</span></a>
+        <a class="xcard" href="#delivery"><img src="images/buick-encore-gx.webp" alt="" loading="lazy"><b>Delivery</b><span>We bring the car to you, 7 AM to 4 PM.</span></a>
       </div>
     </div>
   </section>
@@ -1055,7 +1064,7 @@ input.sig { font-family: "Brush Script MT", "Segoe Script", cursive; font-size: 
     { id: "f7", name: "BMW 3 Series", type: "car", seats: 5, trans: "Automatic", fuel: "Gas", rate: 49, img: "images/bmw-3-series.webp", fleet: true },
     { id: "f2", name: "Kia Sorento AWD", type: "suv", seats: 7, trans: "Automatic", fuel: "Gas", rate: 72, img: "images/kia-sorento.webp", fleet: true },
     { id: "f5", name: "Buick Encore GX", type: "suv", seats: 5, trans: "Automatic", fuel: "Gas", rate: 72, img: "images/buick-encore-gx.webp", fleet: true },
-    { id: "f1", name: "Hyundai Elantra Hybrid", type: "car", seats: 5, trans: "Automatic", fuel: "Hybrid", rate: 49, img: "images/hyundai-elantra-hybrid.webp", fleet: true },
+    { id: "f1", name: "2026 Hyundai Elantra Hybrid", type: "car", seats: 5, trans: "Automatic", fuel: "Hybrid", rate: 49, img: "images/hyundai-elantra-hybrid.webp", fleet: true },
     { id: "f9", name: "2017 Mercedes-Benz CLA 250 (White)", type: "car", seats: 5, trans: "Automatic", fuel: "Gas", rate: 65, img: "", fleet: true },
     { id: "f8", name: "2013 Mercedes-Benz C300 (White)", type: "car", seats: 5, trans: "Automatic", fuel: "Gas", rate: 49, img: "", fleet: true },
     { id: "f3", name: "Chevrolet Impala", type: "car", seats: 5, trans: "Automatic", fuel: "Gas", rate: 49, img: "images/chevrolet-impala.webp", fleet: true },
@@ -1161,6 +1170,7 @@ input.sig { font-family: "Brush Script MT", "Segoe Script", cursive; font-size: 
         var c = byId(x.carId), days = dealDays(x.term), regular = c.rate * days, saved = regular - x.price;
         var row = document.createElement("div"); row.className = "deal";
         var left = document.createElement("div"); left.style.minWidth = "0";
+        if (c.img) { var im = document.createElement("img"); im.className = "deal-photo"; im.src = c.img; im.alt = c.name; im.loading = "lazy"; left.appendChild(im); }
         var t = document.createElement("div"); t.className = "t"; t.textContent = x.title + " · " + c.name;
         left.appendChild(t);
         if (x.detail) { var d = document.createElement("div"); d.className = "d"; d.textContent = x.detail; left.appendChild(d); }
